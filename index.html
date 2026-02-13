@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For my baby Becky 🧸🎀</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Quicksand", "Segoe UI", "Helvetica Neue", sans-serif;
+      }
+
+      body {
+        background: linear-gradient(145deg, #2b1a3a 0%, #1e1029 100%);
+        min-height: 100vh;
+        padding: 2rem 1.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      .sparkle {
+        position: fixed;
+        top: -20px;
+        pointer-events: none;
+        z-index: 100;
+        font-size: 1.2rem;
+        animation: fallSlow linear infinite;
+        color: #e6d0ff;
+        text-shadow:
+          0 0 6px #b266ff,
+          0 0 10px #ffffff;
+        opacity: 0.7;
+        will-change: transform;
+      }
+
+      @keyframes fallSlow {
+        0% {
+          transform: translateY(0) rotate(0deg);
+          opacity: 0.7;
+        }
+        100% {
+          transform: translateY(100vh) rotate(360deg);
+          opacity: 0.1;
+        }
+      }
+
+      body::before {
+        content: "🧸🎀🌸💖🐻✨";
+        position: absolute;
+        top: 10px;
+        left: 20px;
+        font-size: 32px;
+        opacity: 0.1;
+        white-space: nowrap;
+        transform: rotate(-5deg);
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      body::after {
+        content: "💗🐻💗🐻💗";
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        font-size: 44px;
+        opacity: 0.1;
+        transform: rotate(3deg);
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .website-wrapper {
+        max-width: 1100px;
+        width: 100%;
+        background: rgba(218, 200, 255, 0.9);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-radius: 56px 56px 56px 56px;
+        box-shadow:
+          0 20px 40px rgba(106, 13, 173, 0.25),
+          0 8px 16px rgba(170, 130, 240, 0.4),
+          0 0 0 2px rgba(255, 255, 255, 0.6) inset;
+        padding: 2.5rem 2rem;
+        border: 1px solid #c7a2ff;
+        position: relative;
+        z-index: 10;
+      }
+
+      .teddy-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+      }
+
+      .teddy-header h1 {
+        font-size: 3rem;
+        font-weight: 600;
+        background: linear-gradient(135deg, #4b0082, #8a2be2);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        letter-spacing: 2px;
+        text-shadow: 2px 2px 12px rgba(138, 43, 226, 0.3);
+        word-break: break-word;
+      }
+
+      .floating-bears {
+        font-size: 3.6rem;
+        line-height: 1;
+        filter: drop-shadow(0 10px 12px rgba(106, 13, 173, 0.3));
+        display: inline-block;
+        animation: gentleWave 3s infinite ease-in-out;
+        transform-origin: center;
+        will-change: transform, filter;
+      }
+
+      .floating-bears:first-of-type {
+        animation: gentleWave 3.2s infinite ease-in-out;
+      }
+
+      .floating-bears:last-of-type {
+        animation: gentleWave 2.8s infinite ease-in-out;
+      }
+
+      @keyframes gentleWave {
+        0%,
+        100% {
+          transform: translateY(0) scale(1) rotate(0deg);
+          filter: drop-shadow(0 10px 12px rgba(106, 13, 173, 0.3));
+        }
+        25% {
+          transform: translateY(-3px) scale(1.05) rotate(-2deg);
+          filter: drop-shadow(0 15px 18px rgba(138, 43, 226, 0.5));
+        }
+        50% {
+          transform: translateY(0) scale(1.02) rotate(0deg);
+          filter: drop-shadow(0 12px 15px rgba(106, 13, 173, 0.4));
+        }
+        75% {
+          transform: translateY(3px) scale(1.05) rotate(2deg);
+          filter: drop-shadow(0 15px 18px rgba(138, 43, 226, 0.5));
+        }
+      }
+
+      .heart-divider {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 18px;
+        margin: 30px 0 28px 0;
+        color: #8a2be2;
+        font-size: 1.8rem;
+      }
+
+      .heart-divider span {
+        background: rgba(180, 130, 255, 0.85);
+        padding: 8px 22px;
+        border-radius: 100px;
+        backdrop-filter: blur(4px);
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: #4b0082;
+        letter-spacing: 4px;
+        box-shadow: 0 4px 8px #b588ff;
+      }
+
+      .love-messages {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 28px;
+        margin: 20px 0 20px;
+      }
+
+      .message-card {
+        background: white;
+        padding: 30px 20px;
+        border-radius: 48px 20px 48px 20px;
+        background: rgba(245, 235, 255, 0.9);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        box-shadow: 0 15px 25px rgba(106, 13, 173, 0.2);
+        border: 2px solid rgba(255, 255, 255, 0.9);
+        transition: 0.25s ease;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .message-card:hover {
+        transform: scale(1.02) translateY(-6px);
+        background: rgba(235, 220, 255, 0.95);
+        border: 2px solid #b266ff;
+        box-shadow: 0 20px 30px #b266ff;
+      }
+
+      .bear-icon {
+        font-size: 3.8rem;
+        margin-bottom: 6px;
+        filter: drop-shadow(0 6px 6px #b266ff);
+      }
+
+      .message-card h3 {
+        font-size: 2rem;
+        font-weight: 600;
+        color: #4b0082;
+        margin-bottom: 8px;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .message-card p {
+        font-size: 1.25rem;
+        color: #2e1a47;
+        line-height: 1.5;
+        font-weight: 500;
+        background: rgba(220, 200, 255, 0.7);
+        padding: 12px 18px;
+        border-radius: 40px 16px 40px 16px;
+        backdrop-filter: blur(2px);
+        width: 100%;
+      }
+
+      .message-card p i {
+        color: #4b0082;
+        font-style: normal;
+        background: #e6d5ff;
+        padding: 2px 12px;
+        border-radius: 40px;
+      }
+
+      .teddy-bear-gallery {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        margin: 45px 0 30px;
+        background: rgba(190, 150, 255, 0.65);
+        border-radius: 120px 120px 120px 120px;
+        padding: 30px 15px;
+        backdrop-filter: blur(8px);
+        border: 2px dashed #b266ff;
+        position: relative;
+      }
+
+      .teddy-item {
+        font-size: 3.6rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: rgba(245, 235, 255, 0.7);
+        padding: 10px 20px;
+        border-radius: 80px;
+        transition: 0.2s;
+        box-shadow: 0 4px 12px #b266ff;
+      }
+
+      .teddy-item span {
+        font-size: 1rem;
+        background: #d9b5ff;
+        padding: 6px 16px;
+        border-radius: 50px;
+        color: #4b0082;
+        font-weight: 700;
+        margin-top: 5px;
+        letter-spacing: 2px;
+        backdrop-filter: blur(2px);
+      }
+
+      .teddy-item:hover {
+        transform: rotate(5deg) scale(1.1);
+        background: #f0e0ff;
+      }
+
+      .love-letter {
+        background: rgba(215, 185, 255, 0.95);
+        padding: 35px 30px;
+        border-radius: 80px 20px 80px 20px;
+        margin-top: 30px;
+        box-shadow:
+          0 8px 0 #b266ff,
+          0 20px 40px #c285fd;
+        border: 3px solid white;
+        position: relative;
+      }
+
+      .love-letter h2 {
+        font-size: 2.4rem;
+        font-weight: 600;
+        color: #4b0082;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        justify-content: center;
+        margin-bottom: 24px;
+      }
+
+      .letter-content {
+        font-size: 1.45rem;
+        font-weight: 500;
+        color: #2d1742;
+        background: white;
+        padding: 32px 35px;
+        border-radius: 60px 16px 60px 16px;
+        backdrop-filter: blur(2px);
+        box-shadow: 0 2px 12px #d5b5ff inset;
+        line-height: 1.65;
+        border: 1px solid #b266ff;
+        font-family: "Kalam", "Quicksand", cursive;
+      }
+
+      .letter-content .becky-name {
+        background: #d9b5ff;
+        padding: 3px 18px;
+        border-radius: 50px;
+        display: inline-block;
+        color: #4b0082;
+        font-weight: 700;
+        font-family: "Quicksand", sans-serif;
+      }
+
+      .signature-love {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 30px;
+        align-items: center;
+        gap: 15px;
+        font-size: 1.7rem;
+        color: #4b0082;
+        font-weight: 600;
+        border-top: 3px dotted #b266ff;
+        padding-top: 25px;
+      }
+
+      .footer-bears {
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        font-size: 2.2rem;
+      }
+
+      .music-player-wrapper {
+        display: flex;
+        justify-content: center;
+        margin: 0 0 20px 0;
+        width: 100%;
+      }
+      .music-button {
+        background: rgba(190, 150, 255, 0.95);
+        backdrop-filter: blur(8px);
+        border: 2px solid #b266ff;
+        border-radius: 60px;
+        padding: 12px 24px;
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #4b0082;
+        display: inline-flex;
+        align-items: center;
+        gap: 15px;
+        box-shadow:
+          0 6px 0 #8a2be2,
+          0 10px 20px #c58aff;
+        cursor: pointer;
+        transition: 0.1s ease;
+        line-height: 1;
+      }
+
+      .music-button:active {
+        transform: translateY(5px);
+        box-shadow:
+          0 2px 0 #8a2be2,
+          0 10px 18px #c58aff;
+      }
+      .music-button span {
+        font-size: 2rem;
+      }
+
+      #bgAudio {
+        display: none;
+      }
+
+      @import url("https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap");
+
+      /* ===== RESPONSIVE TWEAKS FOR MOBILE ===== */
+      @media (max-width: 600px) {
+        body {
+          padding: 1rem 0.8rem;
+        }
+        
+        .website-wrapper {
+          padding: 1.8rem 1.2rem;
+          border-radius: 40px 40px 40px 40px;
+        }
+        
+        .teddy-header {
+          gap: 8px;
+          margin-bottom: 20px;
+        }
+        
+        .teddy-header h1 {
+          font-size: 2.2rem;
+        }
+        
+        .floating-bears {
+          font-size: 2.5rem;
+        }
+        
+        .heart-divider {
+          gap: 8px;
+          margin: 20px 0 20px;
+        }
+        
+        .heart-divider span {
+          font-size: 1rem;
+          padding: 6px 12px;
+          letter-spacing: 2px;
+          white-space: nowrap;
+        }
+        
+        .music-button {
+          padding: 10px 16px;
+          font-size: 1.1rem;
+          gap: 8px;
+          white-space: nowrap;
+        }
+        
+        .music-button span {
+          font-size: 1.5rem;
+        }
+        
+        .message-card {
+          padding: 20px 15px;
+        }
+        
+        .message-card h3 {
+          font-size: 1.8rem;
+        }
+        
+        .message-card p {
+          font-size: 1.1rem;
+          padding: 10px 12px;
+        }
+        
+        .teddy-bear-gallery {
+          gap: 15px;
+          padding: 20px 10px;
+          border-radius: 60px 60px 60px 60px;
+        }
+        
+        .teddy-item {
+          font-size: 2.8rem;
+          padding: 8px 12px;
+        }
+        
+        .teddy-item span {
+          font-size: 0.8rem;
+          padding: 4px 10px;
+        }
+        
+        .love-letter {
+          padding: 25px 20px;
+        }
+        
+        .love-letter h2 {
+          font-size: 1.8rem;
+          gap: 8px;
+        }
+        
+        .letter-content {
+          font-size: 1.1rem;
+          padding: 22px 20px;
+        }
+        
+        .signature-love {
+          font-size: 1.3rem;
+          gap: 8px;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+        
+        .footer-bears {
+          font-size: 1.8rem;
+          gap: 5px;
+          flex-wrap: wrap;
+        }
+        
+        div[style*="position: fixed"] {
+          display: none; /* Hide fixed corner emojis on mobile to save space */
+        }
+      }
+
+      /* Extra small devices (under 400px) */
+      @media (max-width: 400px) {
+        .teddy-header h1 {
+          font-size: 1.8rem;
+        }
+        
+        .floating-bears {
+          font-size: 2rem;
+        }
+        
+        .heart-divider span {
+          font-size: 0.9rem;
+          padding: 4px 8px;
+        }
+        
+        .music-button {
+          font-size: 1rem;
+          padding: 8px 12px;
+        }
+        
+        .love-letter h2 {
+          font-size: 1.5rem;
+        }
+        
+        .letter-content {
+          font-size: 1rem;
+          padding: 18px 15px;
+        }
+      }
+    </style>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="website-wrapper">
+      <div class="music-player-wrapper">
+        <div class="music-button" id="musicPlayPauseBtn">
+          <span>🎀</span>
+          <span id="musicButtonText">A song for u （click）</span>
+          <span>🧸</span>
+        </div>
+      </div>
+
+      <div class="teddy-header">
+        <span class="floating-bears">🧸🎀🧸</span>
+        <h1>For my Becky</h1>
+        <span class="floating-bears">🧸💗🧸</span>
+      </div>
+
+      <div style="text-align: center; margin-bottom: 10px">
+        <span
+          style="
+            background: #d9b5ff;
+            padding: 8px 25px;
+            border-radius: 60px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #4b0082;
+            box-shadow: 0 6px 0 #b266ff;
+            display: inline-block;
+          "
+        >
+          🐻💖 my sweet baby girl 💖🐻
+        </span>
+      </div>
+
+      <div class="heart-divider">
+        <span>🌸</span>
+        <span>🧸 BECKY 🧸</span>
+        <span>🌸</span>
+      </div>
+
+      <div class="love-messages">
+        <div class="message-card">
+          <div class="bear-icon">🧸💕</div>
+          <h3>pretty af</h3>
+          <p>
+            becky, your eyes,your lips,ur tongue <br />gosh ur sooo pretty 🌸✨
+            <br /><i>i have no words to describe ur beauty</i>
+          </p>
+          <div style="margin-top: 12px; font-size: 2rem">🎀🐻🎀</div>
+        </div>
+        <div class="message-card">
+          <div class="bear-icon">🐻🎀</div>
+          <h3>ur personality</h3>
+          <p>
+            you have a kind soul, <br />so gentle & so pure 🕯️🤍<br /><i
+              >are u an angel?</i
+            >
+            💗
+          </p>
+          <div style="margin-top: 12px; font-size: 2rem">🍬🧸🍬</div>
+        </div>
+        <div class="message-card">
+          <div class="bear-icon">💗🧸</div>
+          <h3>my everything</h3>
+          <p>
+            every moment i spent with u feels...lovely,just great 🎩✨<br /><i
+              >ur my favorite person</i
+            >
+            🍓
+          </p>
+          <div style="margin-top: 12px; font-size: 2rem">🐻💞🐻</div>
+        </div>
+      </div>
+      <div class="teddy-bear-gallery">
+        <div class="teddy-item">
+          🧸🧸🧸
+          <span>hugs and kisses</span>
+        </div>
+        <div class="teddy-item">
+          🐻🎀
+          <span>ur cute</span>
+        </div>
+        <div class="teddy-item">
+          🧸💤
+          <span>u like sleeping</span>
+        </div>
+        <div class="teddy-item">
+          🧸🌸
+          <span>ur sweet</span>
+        </div>
+        <div class="teddy-item">
+          🧸💖
+          <span>I love u</span>
+        </div>
+      </div>
+      <div class="love-letter">
+        <h2><span>🧸</span> to my dearest baby Becky <span>🧸</span></h2>
+        <div class="letter-content">
+          <p style="margin-bottom: 22px">
+            <span class="becky-name">💗 Becky 💗</span> you are the most
+            beautiful part of my life. I love everything abt you, your
+            sweetness, your heart, your eyes, your voice. i admire your
+            personality, your kindness, and the way you care for everyone. you
+            deserve all the teddy bears in the world 🧸🎀.
+          </p>
+          <p>
+            the times we played chess and talked about random stuff, the times
+            we made jokes and made deals,the times u asked questions,the times
+            we talked till late,the times u slept on me, the times we lacked
+            words but still managed to talk... those moments are so precious to
+            me. you make me feel so loved and appreciated, and i hope i do the
+            same for you. you are exactly as pretty as you are. every time you
+            see a teddy bear, i hope you feel how much i adore you. you’re my
+            dream come true, my precious baby girl.Happy Valentine`s 🌸🐻💕
+          </p>
+          <div
+            style="
+              display: flex;
+              justify-content: center;
+              margin-top: 30px;
+              gap: 8px;
+              font-size: 2.6rem;
+            "
+          >
+            🧸🤍🧸🤍🧸
+          </div>
+        </div>
+      </div>
+
+      <div class="signature-love">
+        <span style="font-size: 2.2rem">🐻💘🐻</span>
+        <span
+          style="background: #d9b5ff; padding: 6px 20px; border-radius: 60px"
+        >
+          I love u to the moon and beyond
+        </span>
+        <span style="font-size: 2.2rem">🧸🎀🧸</span>
+      </div>
+
+      <div class="footer-bears">
+        <span>🧸</span><span>🎀</span><span>🧸</span><span>💗</span
+        ><span>🧸</span><span>🌸</span><span>🧸</span><span>🍰</span
+        ><span>🧸</span>
+      </div>
+      <div
+        style="
+          text-align: center;
+          margin-top: 22px;
+          color: #4b0082;
+          font-weight: 600;
+          font-size: 1.2rem;
+          letter-spacing: 2px;
+        "
+      >
+        🌸 thank you for being with me,Becky — feel appreciated and loved 🌸
+      </div>
+      <div style="text-align: center; margin-top: 8px">
+        <span style="background: white; padding: 4px 22px; border-radius: 60px"
+          >🧸 i love you more than all these teddy bears,more than i could ever
+          explain. 🧸</span
+        >
+      </div>
+    </div>
+
+    <div
+      style="
+        position: fixed;
+        bottom: 10px;
+        left: 10px;
+        opacity: 0.2;
+        font-size: 48px;
+        z-index: 1;
+      "
+    >
+      🧸🎀🐻💗🧸
+    </div>
+    <div
+      style="
+        position: fixed;
+        top: 20px;
+        right: 30px;
+        opacity: 0.15;
+        font-size: 58px;
+        transform: rotate(10deg);
+        z-index: 1;
+      "
+    >
+      🐻💖🐻
+    </div>
+
+    <audio id="bgAudio" loop preload="auto">
+      <source src="free.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element. For the full experience,
+      please use a modern browser.
+    </audio>
+
+    <script>
+      (function () {
+        const audio = document.getElementById("bgAudio");
+        const btn = document.getElementById("musicPlayPauseBtn");
+        const btnText = document.getElementById("musicButtonText");
+
+        function updateButtonText() {
+          if (audio.paused) {
+            btnText.innerText = " A song for u （click）";
+          } else {
+            btnText.innerText = "Pause song";
+          }
+        }
+
+        updateButtonText();
+
+        btn.addEventListener("click", function () {
+          if (audio.paused) {
+            audio
+              .play()
+              .then(() => {
+                updateButtonText();
+                console.log("Audio playing successfully");
+              })
+              .catch((error) => {
+                console.log("Playback failed:", error);
+                btnText.innerText = "❌ Click to retry";
+                if (error.name === "NotAllowedError") {
+                  alert(
+                    "Please click the button again to play the song (browsers require user interaction to start audio).",
+                  );
+                }
+              });
+          } else {
+            audio.pause();
+            updateButtonText();
+          }
+        });
+
+        audio.addEventListener("ended", function () {
+          updateButtonText();
+        });
+
+        audio.addEventListener("error", function (e) {
+          console.log("Audio error:", e);
+          btnText.innerText = "🎵 Audio unavailable";
+        });
+
+        function createSparkle() {
+          const sparkle = document.createElement("div");
+          sparkle.className = "sparkle";
+
+          const sparkles = [
+            "✨",
+            "·",
+            "✧",
+            "✦",
+            "💫",
+            "🩰",
+            "·",
+            "✧",
+            "·",
+            "✨",
+            "·",
+          ];
+          sparkle.innerHTML =
+            sparkles[Math.floor(Math.random() * sparkles.length)];
+
+          sparkle.style.left = Math.random() * 100 + "vw";
+
+          sparkle.style.animationDuration = Math.random() * 7 + 8 + "s";
+
+          const size = Math.random() * 10 + 12;
+          sparkle.style.fontSize = size + "px";
+
+          sparkle.style.animationDelay = Math.random() * 5 + "s";
+
+          sparkle.style.opacity = Math.random() * 0.4 + 0.2; // 0.2-0.6
+
+          document.body.appendChild(sparkle);
+
+          setTimeout(() => {
+            sparkle.remove();
+          }, 20000);
+        }
+
+        setInterval(createSparkle, 800);
+
+        for (let i = 0; i < 5; i++) {
+          setTimeout(createSparkle, i * 200);
+        }
+      })();
+    </script>
+  </body>
+</html>
